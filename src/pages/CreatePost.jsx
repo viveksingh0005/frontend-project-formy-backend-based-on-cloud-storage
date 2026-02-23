@@ -1,0 +1,16 @@
+import React from 'react'
+
+const CreatePost = () => {
+  return (
+    <div className='create-post-section'>
+        <h1>Create post</h1>
+        <form>
+            <input type='file' name='image' accept='image/*'/>
+            <input type="text"name='caption'placeholder='enter caption' required/>
+            <button type='submit'>submit</button>
+        </form>
+    </div>
+  )
+}
+
+export default CreatePost
